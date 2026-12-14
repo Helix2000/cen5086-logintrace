@@ -1,0 +1,10 @@
+[project]
+name = "final-auth-log-mcp"
+version = "0.1.0"
+description = "MCP server for summarizing sample authentication logs"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "google-cloud-storage>=3.18.1",
+    "google-genai>=1.0.0",
+]
