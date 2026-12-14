@@ -85,7 +85,7 @@ To test what would happen if the application requested a file that did not exist
 
 Google Cloud Storage returned a 404 error because the requested file was not available in the bucket.
 
-![Missing file test](missing-file-404.png)
+![Missing file test](-missing-file-404.png)
 
 ## Deployment and troubleshooting
 I originally planned to deploy LoginTrace on Cloud Run and created a Docker image of the application. I wasn’t able to push the image to the Artifact Registry due to connection issues. I also got a permission denied error when I tried to submit a Cloud Build request. As an alternative, I deployed Login Trace to a virtual machine in Compute Engine.
